@@ -1,64 +1,24 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:000000&height=250&section=header&text=hackion&fontSize=80&fontColor=ff1a1a&animation=twinkling&fontAlignY=32&desc=AI-based%20Application%20Security&descAlignY=58&descSize=18" width="100%" alt="hackion">
-  <img src="assets/logo.svg" width="320" alt="Astha anime-style logo">
-  <br>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&color=00ff9d&center=true&vCenter=true&width=700&lines=whoami+%3E+deepansh39;LLM-based+offensive+security;AI-based+AppSec+%2B+Pentesting;Welcome+to+my+terminal." alt="typing intro">
-  <br>
-  <img src="https://img.shields.io/badge/VAPT-Focused-000000?style=for-the-badge&logo=hackthebox&logoColor=00ff9d">
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white">
+<div class="hero">
+<img src="assets/logo.svg" alt="Astha logo" onerror="this.remove()">
+<h1 class="glitch" data-t="HACKION">HACKION</h1>
+<p>Deepanshu · AI-based Application Security · LLM Offensive Security</p>
 </div>
-
-### `> cat about_me.txt`
-
-```yaml
-name:      Deepanshu
-handle:    hackion
-education: B.Tech CSE (2026)
-goal:      AI-based application security and penetration testing
-currently: LLM-based offensive security (labs and authorised targets)
-```
-
-At UpToSkills, I joined as a Web Manual Testing Intern and became
-Manual Testing Team Leader.
-
-### `> cat achievements.log`
-
-- Evil Trust CTF 2026: rank #10 with team Brain Forage
-- TryHackMe: Top 2%
-- Google Cybersecurity Professional Certificate
-
-### `> nmap --topology my_workflow`
-
-```
-  Recon  ──►  Intercept & fuzz  ──►  Verify  ──►  Report
- Shodan         Burp Suite          by hand      write-up
-```
-
-### `> ./run --project featured`
-
-| Project | What it does |
-|---|---|
-| [NetProbe](https://github.com/deepansh39/NetProbe) | Python network scanner |
-| [soc-log-analyzer](https://github.com/deepansh39/soc-log-analyzer) | Detects attacks in Linux logs |
-| [analyzer-packet](https://github.com/deepansh39/analyzer-packet) | Live packet capture with Scapy |
-| [websentinel](https://github.com/deepansh39/websentinel) | OWASP ZAP platform with Flask dashboard |
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,docker,linux,git,bash,mysql,postman&theme=dark" alt="skills">
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=deepansh39&theme=dark&hide_border=true" alt="GitHub streak">
+<pre id="term">&gt; llm_redteam_lab</pre>
+<h2>&gt; whoami</h2>
+<p>B.Tech CSE graduate (2026) aiming for AI-based application security and penetration testing. At UpToSkills, I joined as a Web Manual Testing Intern and became Manual Testing Team Leader.</p>
+<h2>&gt; ai_offensive --focus</h2>
+<div class="grid">
+<div class="card"><h3>🧠 Prompt Injection</h3>Testing how LLM apps can be tricked into ignoring their rules.</div>
+<div class="card"><h3>🤖 AI-assisted Recon</h3>Using LLMs to sort and understand recon data faster.</div>
+<div class="card"><h3>🛡️ OWASP LLM Top 10</h3>Studying the main risks in AI applications.</div>
 </div>
-
-### `> tail -f articles.log`
-
-- [Hello World: Why I Started This Site](posts/hello-world.md)
-
-### `> netstat --connect`
-
-[GitHub](https://github.com/deepansh39) ·
-[Medium](https://medium.com/@deepanshuladwal29)
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:000000&height=100&section=footer" width="100%" alt="">
+<h2>&gt; ls projects/</h2>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/deepansh39/websentinel">WebSentinel</a></h3>OWASP ZAP platform with a Flask dashboard.</div>
+<div class="card"><h3><a href="https://github.com/deepansh39/NetProbe">NetProbe</a></h3>Python network scanner.</div>
+<div class="card"><h3><a href="https://github.com/deepansh39/soc-log-analyzer">SOC Log Analyzer</a></h3>Detects attacks in Linux logs.</div>
 </div>
+<h2>&gt; cat achievements.log</h2>
+<p>🏆 Evil Trust CTF 2026: rank #10, team Brain Forage<br>🔥 TryHackMe: Top 2%</p>
+<h2>&gt; connect</h2>
+<p><a href="https://github.com/deepansh39">GitHub</a> · <a href="https://medium.com/@deepanshuladwal29">Medium</a> · <a href="posts/hello-world.md">Articles</a></p>
