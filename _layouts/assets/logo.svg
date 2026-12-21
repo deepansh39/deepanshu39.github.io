@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#000"/>
+  <path d="M0 20L120 90 0 40ZM0 120L90 122 0 138ZM0 240L130 160 20 260ZM400 15L280 90 400 38ZM400 118L310 122 400 140ZM400 235L270 160 375 260Z" fill="#8B0000"/>
+  <path d="M95 100Q200 25 305 90Q235 170 95 100Z" fill="#fff" stroke="#ff1a1a" stroke-width="7"/>
+  <circle cx="203" cy="98" r="38" fill="#ff1a1a"/>
+  <ellipse cx="203" cy="98" rx="11" ry="27" fill="#000"/>
+  <circle cx="217" cy="82" r="10" fill="#fff"/>
+  <path d="M85 80Q200 0 320 62L300 66Q200 25 85 80Z" fill="#ff1a1a"/>
+  <path d="M305 100L345 105 320 130 360 135 290 190 312 145 285 142Z" fill="#00ff9d"/>
+  <text x="200" y="225" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif"
+        font-size="68" font-style="italic" letter-spacing="8" fill="#ff1a1a"
+        stroke="#fff" stroke-width="2">ASTHA</text>
+</svg>  
