@@ -1,30 +1,62 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>hackion | Deepanshu</title>
-  <style>
-    :root { color-scheme: dark; }
-    html, body { background: #000; margin: 0; }
-    body { color: #e6e6e6; font: 17px/1.7 system-ui, sans-serif; }
-    main { max-width: 900px; margin: auto; padding: 20px; }
-    img { max-width: 100%; }
-    a { color: #00ff9d; }
-    h1, h2, h3 { color: #ff3333; }
-    h3 code { color: #00ff9d; }
-    code { background: #0d0d0d; padding: 2px 6px; border-radius: 6px; }
-    pre {
-      background: #0d0d0d; border: 1px solid #330000;
-      border-radius: 10px; padding: 16px; overflow-x: auto;
-    }
-    pre code { padding: 0; color: #00ff9d; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { border: 1px solid #330000; padding: 8px 12px; text-align: left; }
-    th { color: #ff3333; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hackion | AI Offensive Security</title>
+<style>
+:root{color-scheme:dark;--r:#ff1a3c;--g:#00ff9d;--c:#00e5ff}
+body{margin:0;background:#000;color:#e8e8e8;font:16px/1.7 ui-monospace,monospace;overflow-x:hidden}
+canvas{position:fixed;inset:0;z-index:-1}
+#rain{opacity:.28}
+main{max-width:920px;margin:auto;padding:20px}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#0006 4px)}
+a{color:var(--c)} img{max-width:100%}
+.hero{text-align:center;padding:40px 0}
+.hero img{width:300px;filter:drop-shadow(0 0 25px var(--r));animation:float 4s ease-in-out infinite}
+.glitch{font:900 clamp(48px,13vw,120px)/1 Impact,sans-serif;letter-spacing:8px;margin:10px;position:relative;text-shadow:0 0 30px var(--r)}
+.glitch:before,.glitch:after{content:attr(data-t);position:absolute;inset:0;animation:gl 2.2s infinite steps(2)}
+.glitch:before{color:var(--r);transform:translate(-4px);clip-path:inset(0 0 60% 0)}
+.glitch:after{color:var(--c);transform:translate(4px);clip-path:inset(60% 0 0 0);animation-direction:reverse}
+h2{color:var(--g);text-shadow:0 0 12px var(--g);margin-top:50px}
+#term{background:#050505ee;border:1px solid var(--g);border-radius:12px;padding:18px;min-height:170px;color:var(--g);white-space:pre-wrap;box-shadow:0 0 30px #00ff9d44}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{padding:18px;border-radius:14px;border:2px solid transparent;background:linear-gradient(#08080c,#08080c) padding-box,linear-gradient(var(--a,0deg),var(--r),#000,var(--c)) border-box;animation:spin 4s linear infinite;transition:transform .15s,box-shadow .2s}
+.card:hover{box-shadow:0 0 35px #ff1a3c99}
+.card h3{margin:0;color:var(--r)}
+.reveal{opacity:0;translate:0 40px;transition:opacity .7s,translate .7s}
+.reveal.on{opacity:1;translate:0}
+#boot{position:fixed;inset:0;z-index:9;background:#000;display:grid;place-items:center;color:var(--g);font-size:clamp(20px,6vw,42px);animation:out .6s 1.6s forwards}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes gl{20%{clip-path:inset(20% 0 45% 0)}40%{clip-path:inset(70% 0 5% 0)}60%{clip-path:inset(5% 0 75% 0)}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}canvas,#boot{display:none}.reveal{opacity:1;translate:0}}
+</style>
 </head>
 <body>
-  <main>{{ content }}</main>
+<div id="boot">[ ACCESS GRANTED ]</div>
+<canvas id="rain"></canvas><canvas id="net"></canvas>
+<main>{{ content }}</main>
+<script>
+const R=document.getElementById('rain'),N=document.getElementById('net'),r=R.getContext('2d'),n=N.getContext('2d');
+let W,H,drops,m={x:-999,y:-999};
+function size(){W=R.width=N.width=innerWidth;H=R.height=N.height=innerHeight;drops=Array(Math.ceil(W/16)).fill(0).map(()=>Math.random()*H/16)}
+size();onresize=size;onpointermove=e=>m={x:e.clientX,y:e.clientY};
+setInterval(()=>{r.fillStyle='#0002';r.fillRect(0,0,W,H);r.font='15px monospace';
+drops.forEach((y,i)=>{r.fillStyle=i%5?'#00ff9d':'#ff1a3c';r.fillText('01アカサタナ#$%<>'[Math.random()*14|0],i*16,y*16);drops[i]=y*16>H&&Math.random()>.97?0:y+1})},60);
+const P=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,a:Math.random()-.5,b:Math.random()-.5}));
+(function draw(){n.clearRect(0,0,W,H);
+P.forEach((p,i)=>{p.x=(p.x+p.a+W)%W;p.y=(p.y+p.b+H)%H;n.fillStyle='#00e5ff';n.fillRect(p.x,p.y,3,3);
+[...P.slice(i+1),m].forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){n.strokeStyle='rgba(255,26,60,'+(1-d/130)+')';n.beginPath();n.moveTo(p.x,p.y);n.lineTo(q.x,q.y);n.stroke()}})});
+requestAnimationFrame(draw)})();
+const t=document.getElementById('term');
+if(t){const s='> boot llm_redteam_lab\n> loading models .......... OK\n> scope: authorised targets only\n> testing prompt injection paths\n> verifying findings by hand\n> report ready_ ';let i=0;t.textContent='';
+(function type(){t.textContent=s.slice(0,i++);if(i>s.length){i=0;setTimeout(type,2500)}else setTimeout(type,45)})()}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')));
+document.querySelectorAll('main h2,.card').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+document.querySelectorAll('.card').forEach(c=>{c.onpointermove=e=>{const b=c.getBoundingClientRect();c.style.transform='perspective(600px) rotateY('+(e.clientX-b.left-b.width/2)/14+'deg) rotateX('+(b.height/2+b.top-e.clientY)/14+'deg)'};c.onpointerleave=()=>c.style.transform=''});
+</script>
 </body>
 </html>
