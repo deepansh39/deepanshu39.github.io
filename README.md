@@ -20,5 +20,14 @@
 </div>
 <h2>&gt; cat achievements.log</h2>
 <p>🏆 Evil Trust CTF 2026: rank #10, team Brain Forage<br>🔥 TryHackMe: Top 2%</p>
+<h2 id="writeups">&gt; ls writeups/</h2>
+<div class="grid">
+{% for post in site.posts %}
+<div class="card">
+<h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+{{ post.date | date: "%d %b %Y" }}
+</div>
+{% endfor %}
+</div>
 <h2>&gt; connect</h2>
 <p><a href="https://github.com/deepansh39">GitHub</a> · <a href="https://medium.com/@deepanshuladwal29">Medium</a> · <a href="posts/hello-world.md">Articles</a></p>
